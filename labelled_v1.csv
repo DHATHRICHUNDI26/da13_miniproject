@@ -1,0 +1,32 @@
+
+question_id,category,question,expected_answer,relevant_chunk_ids,answerable
+Q01,Casual Leave,How many days of casual leave does an employee receive annually?,12 days of casual leave per calendar year,leave_policy_0,True
+Q02,Casual Leave,How early must casual leave be applied for?,At least 2 working days in advance,leave_policy_0,True
+Q03,Casual Leave,Can employees take half-day casual leave?,Yes half-day casual leave is allowed,leave_policy_0,True
+Q04,Casual Leave,Can casual leave be taken during probation?,No casual leave is allowed only from the fourth month,leave_policy_0,True
+Q05,Casual Leave,Does casual leave during the notice period require HR approval?,Yes HR approval is required,leave_policy_0,True
+Q06,Sick Leave,How many sick leave days are provided annually?,8 days of sick leave per calendar year,leave_policy_0,True
+Q07,Sick Leave,Can sick leave be applied on the same day?,Yes sick leave can be applied on the same day,leave_policy_0,True
+Q08,Sick Leave,Can sick leave be applied after returning to work?,Yes within 2 working days after returning,leave_policy_0,True
+Q09,Sick Leave,Is half-day sick leave allowed?,Yes half-day sick leave is allowed,leave_policy_0,True
+Q10,Sick Leave,Can employees take sick leave during probation?,Yes sick leave is allowed during the first 3 months of probation,leave_policy_0,True
+Q11,Leave Entitlement,How many total casual and sick leave days does an employee receive annually?,20 days in total consisting of 12 casual and 8 sick leave days,leave_policy_0,True
+Q12,Leave Entitlement,When are annual leave balances credited?,On 1 January,leave_policy_0,True
+Q13,Leave Entitlement,How many company holidays are provided each year?,10 company holidays,leave_policy_0,True
+Q14,Leave Entitlement,How many unused casual leave days can be carried over?,Up to 5 days,leave_policy_0,True
+Q15,Leave Entitlement,Can unused sick leave be carried over to the next year?,No sick leave cannot be carried over,leave_policy_0,True
+Q16,Application and Approval,Where should employees apply for leave?,Through the HR portal,leave_policy_0,True
+Q17,Application and Approval,Who approves or rejects leave requests?,The reporting manager,leave_policy_0,True
+Q18,Application and Approval,Within how many days must the manager decide on a leave request?,Within 2 working days,leave_policy_0,True
+Q19,Application and Approval,Who handles a leave request when the reporting manager is on leave?,The backup approver named in the HR portal,leave_policy_0,True
+Q20,Application and Approval,Can approved leave be cancelled?,Yes the employee can cancel it before the leave start date,leave_policy_0,True
+Q21,Other Policy Rules,What happens if an employee applies for more leave days than their available balance?,Extra days are treated as loss of pay and require HR approval,leave_policy_0,True
+Q22,Other Policy Rules,When must carried-over casual leave be used?,By 31 March of the next year,leave_policy_0,True
+Q23,Other Policy Rules,What happens if carried-over casual leave is not used by 31 March?,The unused carried-over days lapse,leave_policy_0,True
+Q24,Other Policy Rules,How is the manager notified when approved leave is cancelled?,The manager is notified by email,leave_policy_0,True
+Q25,Other Policy Rules,Are company holidays counted as leave when they fall within a leave period?,No company holidays within a leave period are not counted as leave,leave_policy_0,True
+Q26,Unanswerable,How many maternity leave days does an employee receive?,Maternity leave entitlement is not specified in the policy,,False
+Q27,Unanswerable,How many paternity leave days are provided?,Paternity leave entitlement is not specified in the policy,,False
+Q28,Unanswerable,How many bereavement leave days are available?,Bereavement leave is not specified in the policy,,False
+Q29,Unanswerable,Can employees work from home while on leave?,Work from home arrangements are not specified in the policy,,False
+Q30,Unanswerable,Is unused sick leave paid out when an employee leaves the company?,Sick leave payout on leaving is not specified in the policy,,False

@@ -1,0 +1,5 @@
+Version,K,Hit Rate,MRR,Answerable Questions,Unanswerable Questions
+V1,3,1.0,1.0,25,5
+V1,5,1.0,1.0,25,5
+V2,3,0.96,0.8933,25,5
+V2,5,1.0,0.8967,25,5
